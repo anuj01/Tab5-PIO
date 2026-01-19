@@ -22,10 +22,13 @@ void create_screen_main() {
     {
         lv_obj_t *parent_obj = obj;
         {
+            // TimeLabel
             lv_obj_t *obj = lv_label_create(parent_obj);
-            lv_obj_set_pos(obj, 114, 85);
+            objects.time_label = obj;
+            lv_obj_set_pos(obj, 194, 102);
             lv_obj_set_size(obj, LV_SIZE_CONTENT, LV_SIZE_CONTENT);
-            lv_label_set_text(obj, "Hello, world!");
+            lv_obj_set_style_text_font(obj, &lv_font_montserrat_48, LV_PART_MAIN | LV_STATE_DEFAULT);
+            lv_label_set_text(obj, "00:00");
         }
         {
             // bright_arc
@@ -65,6 +68,7 @@ void create_screen_main() {
 void delete_screen_main() {
     lv_obj_delete(objects.main);
     objects.main = 0;
+    objects.time_label = 0;
     objects.bright_arc = 0;
     objects.brightness_label = 0;
 }

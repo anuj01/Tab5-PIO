@@ -9,6 +9,7 @@ extern "C" {
 
 typedef struct _objects_t {
     lv_obj_t *main;
+    lv_obj_t *time_label;
     lv_obj_t *bright_arc;
     lv_obj_t *brightness_label;
 } objects_t;

@@ -23,7 +23,7 @@ static void lv_indev_read(lv_indev_t *indev_driver, lv_indev_data_t *data)
 
         data->state = LV_INDEV_STATE_PRESSED;
 
-        Serial.printf("X: %d, Y: %d\n", touch.x, touch.y);
+        //Serial.printf("X: %d, Y: %d\n", touch.x, touch.y);
     }
     else
     {
