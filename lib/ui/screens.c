@@ -25,10 +25,10 @@ void create_screen_main() {
             // TimeLabel
             lv_obj_t *obj = lv_label_create(parent_obj);
             objects.time_label = obj;
-            lv_obj_set_pos(obj, 194, 102);
+            lv_obj_set_pos(obj, 369, 98);
             lv_obj_set_size(obj, LV_SIZE_CONTENT, LV_SIZE_CONTENT);
-            lv_obj_set_style_text_font(obj, &lv_font_montserrat_48, LV_PART_MAIN | LV_STATE_DEFAULT);
-            lv_label_set_text(obj, "00:00");
+            lv_obj_set_style_text_font(obj, &ui_font_alarm_font_78, LV_PART_MAIN | LV_STATE_DEFAULT);
+            lv_label_set_text(obj, "00:00:00");
         }
         {
             // bright_arc

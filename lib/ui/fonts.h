@@ -7,6 +7,8 @@
 extern "C" {
 #endif
 
+extern const lv_font_t ui_font_led_font_72;
+extern const lv_font_t ui_font_alarm_font_78;
 
 
 #ifdef __cplusplus
